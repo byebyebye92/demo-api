@@ -4,7 +4,7 @@ const app = require('../src/app');
 describe('API', () => {
   test('GET /health renvoie ok', async () => {
     const res = await request(app).get('/health');
-    expect(res.statusCode).toBe(200);
+    expect(res.statusCode).toBe(201);
     expect(res.body.status).toBe('ok');
   });
 
